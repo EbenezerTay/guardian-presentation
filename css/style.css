@@ -344,11 +344,12 @@ body.show-ui .hint { opacity: 1; }
 .cat.on { background: linear-gradient(90deg, #FFE8D6, rgba(255,232,214,0)); color: var(--ink); font-weight: 800; }
 .cat.on b { background: var(--orange); color: #fff; }
 .s-brand .visual { position: relative; }
-.s-brand .visual .photo { position: absolute; right: -112px; top: 40px; width: 640px; height: 840px; border-radius: 40px 0 0 40px; overflow: hidden; }
-.s-brand .visual .photo img { width: 100%; height: 100%; object-fit: cover; object-position: 30% 50%; }
-.s-brand .visual .bottle { position: absolute; left: -40px; top: -30px; width: 600px; filter: drop-shadow(0 40px 50px rgba(110,60,10,.28)); animation: float 7s var(--ease-io) infinite alternate; }
+.s-brand .visual .photo { position: absolute; right: -112px; top: -92px; bottom: -84px; width: 800px; border-radius: 0; overflow: hidden; }
+.s-brand .visual .photo img { width: 100%; height: 100%; object-fit: cover; object-position: 38% 50%; }
+.s-brand .visual .inset { position: absolute; left: -10px; bottom: 30px; width: 300px; height: 380px; border-radius: 30px; overflow: hidden; border: 10px solid #fff; box-shadow: var(--shadow); }
+.s-brand .visual .inset img { width: 100%; height: 100%; object-fit: cover; object-position: 55% 50%; }
 @keyframes float { from { transform: translateY(0) rotate(0deg); } to { transform: translateY(-16px) rotate(-1.2deg); } }
-.est { position: absolute; left: 40px; bottom: 40px; padding: 22px 30px; border-radius: 24px; background: rgba(255,255,255,.88); backdrop-filter: blur(10px); box-shadow: var(--shadow); }
+.est { position: absolute; left: 290px; bottom: 60px; padding: 22px 30px; border-radius: 24px; background: rgba(255,255,255,.88); backdrop-filter: blur(10px); box-shadow: var(--shadow); }
 .est .n { font-size: 60px; font-weight: 800; letter-spacing: -.03em; color: var(--orange); line-height: 1; }
 .est .l { font-size: 17px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin-top: 6px; }
 
@@ -578,7 +579,9 @@ body.show-ui .hint { opacity: 1; }
 .qcard .who b { font-size: 25px; font-weight: 800; }
 
 /* 18 Key insights */
-.s-ins .bottle { position: absolute; z-index: 0; right: -30px; top: -10px; width: 280px; transform: rotate(6deg); filter: drop-shadow(0 30px 40px rgba(110,60,10,.25)); }
+.orb { position: absolute; z-index: 0; right: -110px; top: -150px; width: 460px; height: 460px; border-radius: 50%; overflow: hidden; box-shadow: 0 0 0 14px rgba(255,255,255,.75), 0 0 0 15px rgba(242,106,31,.22), var(--shadow); }
+.orb img { width: 100%; height: 100%; object-fit: cover; object-position: 72% 75%; }
+.s-refined .orb img { object-position: 45% 70%; }
 .ins-meta { display: flex; gap: 18px; margin-top: 6px; }
 .ins-meta .pill { font-size: 22px; background: #fff; box-shadow: var(--shadow-soft); color: var(--orange-deep); font-weight: 800; letter-spacing: .02em; }
 .ins-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; margin-top: 46px; }
@@ -627,7 +630,6 @@ body.show-ui .hint { opacity: 1; }
 
 /* 21 Refined problem */
 .s-refined { background: linear-gradient(180deg, #fff, var(--cream)); }
-.s-refined .bottle { position: absolute; z-index: 0; right: -10px; top: -20px; width: 240px; transform: rotate(-14deg); filter: drop-shadow(0 30px 40px rgba(110,60,10,.25)); opacity: .95; }
 .refined { position: relative; margin-top: 20px; padding: 64px 90px 60px; border-radius: 44px; background: #fff; box-shadow: var(--shadow); text-align: center; }
 .refined .qm { position: absolute; font-family: Georgia, serif; font-size: 220px; line-height: 1; color: var(--orange); font-weight: 700; }
 .refined .qm.o { left: 40px; top: -60px; }
@@ -658,7 +660,7 @@ body.show-ui .hint { opacity: 1; }
   .slide, .slide.is-leaving, .stage[data-dir="back"] .slide:not(.is-active), .stage[data-dir="back"] .slide.is-leaving { transform: none !important; }
   .rv, .rv-l, .rv-r, .rv-s, .rv-img { transform: none !important; clip-path: none !important; }
   .split .w > span { transform: none !important; }
-  .ambient i, .s-cover .art img, .s-close .art img, .s-brand .visual .bottle, .s-problem .glow { animation: none !important; }
+  .ambient i, .s-cover .art img, .s-close .art img, .s-problem .glow { animation: none !important; }
   .bar-fill, .slide .donut .val, .draw, .swoosh path, .kw::before, .pop, .rail .ind { transition-duration: 1ms !important; transition-delay: 0ms !important; }
 }
 
@@ -702,4 +704,4 @@ html.print .jmap.focusing [data-c], html.print .jmap.focusing .jstage { opacity:
   .donut .val, .draw, .swoosh path { stroke-dashoffset: 0 !important; }
 }
 
-.s-ins > *:not(.bottle):not(.folio), .s-refined > *:not(.bottle):not(.folio) { position: relative; z-index: 1; }
+.s-ins > *:not(.orb):not(.folio), .s-refined > *:not(.orb):not(.folio) { position: relative; z-index: 1; }
