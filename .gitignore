@@ -1,0 +1,9 @@
+# packaged copy (rebuild with tools or download from releases)
+*.zip
+
+# local tooling
+.claude/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

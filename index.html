@@ -1,0 +1,665 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guardian · Group 02</title>
+<meta name="description" content="Introduction to Enterprise Innovation — Guardian Health & Beauty skincare research, Group 02.">
+<link rel="preload" href="assets/fonts/Manrope.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script>if (/[?&]print\b/.test(location.search)) document.documentElement.classList.add('print');</script>
+</head>
+<body>
+
+<!-- ============ Icon sprite (single consistent line style) ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="swg" x1="0" x2="1"><stop offset="0" stop-color="#F26A1F" stop-opacity="0"/><stop offset=".25" stop-color="#F26A1F"/><stop offset=".75" stop-color="#F7871F"/><stop offset="1" stop-color="#FFB547" stop-opacity="0"/></linearGradient>
+    <linearGradient id="lineFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#F26A1F" stop-opacity=".28"/><stop offset="1" stop-color="#F26A1F" stop-opacity="0"/></linearGradient>
+  </defs>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 12.2a1 1 0 0 1-1 .8H7a1 1 0 0 1-1-.8L5 8z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></symbol>
+  <symbol id="i-store" viewBox="0 0 24 24"><path d="M3.5 9 5 4h14l1.5 5"/><path d="M3.5 9a2.8 2.8 0 0 0 5.67 0 2.8 2.8 0 0 0 5.66 0 2.8 2.8 0 0 0 5.67 0"/><path d="M5 11.5V20h14v-8.5"/><path d="M10 20v-5h4v5"/></symbol>
+  <symbol id="i-poster" viewBox="0 0 24 24"><path d="M8 3h8l3.5 18"/><path d="M8 3 4.5 21"/><rect x="8.5" y="6" width="7" height="7.5" rx="1.2"/><path d="M6.4 16.5h11.2"/></symbol>
+  <symbol id="i-shelf" viewBox="0 0 24 24"><path d="M3 11.5h18M3 20.5h18"/><rect x="5" y="5" width="3.2" height="6.5" rx="1"/><rect x="10" y="7.5" width="4.5" height="4" rx="1"/><rect x="6" y="15" width="4.5" height="5.5" rx="1"/><rect x="15" y="13.5" width="3.2" height="7" rx="1"/></symbol>
+  <symbol id="i-percent" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m9 15 6-6"/><circle cx="9.3" cy="9.3" r="1.1"/><circle cx="14.7" cy="14.7" r="1.1"/></symbol>
+  <symbol id="i-label" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.8h6V4"/><path d="m8.5 10.5 1.5 1.5 3-3M8.5 16l1.5 1.5 3-3"/><path d="M15 11h1.5M15 16.5h1.5"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="M21 7.5 12 3 3 7.5 12 12l9-4.5z"/><path d="M3 7.5v9L12 21l9-4.5v-9"/><path d="M12 12v9"/><path d="M7.5 5.3 16.5 9.8"/></symbol>
+  <symbol id="i-basket" viewBox="0 0 24 24"><path d="M3 10h18l-2 10.2a1 1 0 0 1-1 .8H6a1 1 0 0 1-1-.8L3 10z"/><path d="m7.5 10 4-6M16.5 10l-4-6"/><path d="M9 14v3.5M12 14v3.5M15 14v3.5"/></symbol>
+  <symbol id="i-register" viewBox="0 0 24 24"><rect x="3" y="13" width="18" height="8" rx="2"/><path d="M6 13V9.5h12V13"/><rect x="8" y="3" width="8" height="5" rx="1"/><path d="M12 8v1.5"/><path d="M7 17h10"/></symbol>
+  <symbol id="i-card" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19"/><path d="M6 15h4"/><path d="M17.5 13.3a2.4 2.4 0 0 1 0 3.4"/></symbol>
+  <symbol id="i-staff" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/><path d="M9.5 14.5 12 17l2.5-2.5"/></symbol>
+  <symbol id="i-kiosk" viewBox="0 0 24 24"><rect x="5" y="2.5" width="14" height="13" rx="2"/><path d="M9 21h6M12 15.5V21"/><path d="m12 5.8 1 2.2 2.2 1-2.2 1-1 2.2-1-2.2-2.2-1 2.2-1z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 4.5h10a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2H9l-4 3v-3H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2z"/><path d="M19 9h1a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-1v3l-4-3h-3"/></symbol>
+  <symbol id="i-support" viewBox="0 0 24 24"><rect x="2.5" y="4" width="15" height="12.5" rx="2"/><path d="M6.5 8.5h7M6.5 12h4"/><circle cx="18" cy="17" r="4"/><path d="m16.3 17 1.2 1.2 2.2-2.4"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><path d="M2 3h3l2.6 12h11L21 7H6"/><circle cx="9" cy="20" r="1.5"/><circle cx="17" cy="20" r="1.5"/></symbol>
+  <symbol id="i-idcard" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><circle cx="8.5" cy="11" r="2.4"/><path d="M5 17a3.5 3.5 0 0 1 7 0"/><path d="M14.5 10h4M14.5 14h4"/></symbol>
+  <symbol id="i-burst" viewBox="0 0 24 24"><path d="m12 2 2.4 2.1 3.2-.4.9 3.1 2.8 1.6-1.2 3 1.2 3-2.8 1.6-.9 3.1-3.2-.4L12 22l-2.4-2.1-3.2.4-.9-3.1-2.8-1.6 1.2-3-1.2-3 2.8-1.6.9-3.1 3.2.4z"/><path d="m9 15 6-6"/><circle cx="9.4" cy="9.4" r="1"/><circle cx="14.6" cy="14.6" r="1"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="14" rx="2"/><path d="m3 7.5 9 6.5 9-6.5"/><path d="M8 3.5h8"/></symbol>
+  <symbol id="i-warn" viewBox="0 0 24 24"><path d="M10.3 4.2 2.6 18a2 2 0 0 0 1.7 3h15.4a2 2 0 0 0 1.7-3L13.7 4.2a2 2 0 0 0-3.4 0z"/><path d="M12 9.5v4.5"/><path d="M12 17.3h.01"/></symbol>
+  <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21.2h4"/><path d="M12 2.8a6.2 6.2 0 0 0-3.6 11.3c.6.5 1 1.2 1 2V16h5.2v-.1c0-.8.4-1.5 1-2A6.2 6.2 0 0 0 12 2.8z"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.4"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2 9.5 12 4.5l10 5-10 5-10-5z"/><path d="M6 11.5v4.5c0 1.5 3 3 6 3s6-1.5 6-3v-4.5"/><path d="M22 9.5v5"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21.5s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="m19 15.5.7 1.8 1.8.7-1.8.7L19 20.5l-.7-1.8-1.8-.7 1.8-.7z"/></symbol>
+  <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M7.5 21h9"/><path d="M4 7h16"/><path d="M4 7 1.5 13a3 3 0 0 0 5 0L4 7zM20 7l-2.5 6a3 3 0 0 0 5 0L20 7z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2.8 19.5 5.6v6c0 4.6-3.2 8.4-7.5 9.6-4.3-1.2-7.5-5-7.5-9.6v-6L12 2.8z"/><path d="m8.6 12 2.4 2.4 4.4-4.8"/></symbol>
+  <symbol id="i-facescan" viewBox="0 0 24 24"><path d="M3 8V5a2 2 0 0 1 2-2h3M16 3h3a2 2 0 0 1 2 2v3M21 16v3a2 2 0 0 1-2 2h-3M8 21H5a2 2 0 0 1-2-2v-3"/><path d="M9 9.5v1M15 9.5v1"/><path d="M9 15c1.7 1.3 4.3 1.3 6 0"/></symbol>
+  <symbol id="i-compare" viewBox="0 0 24 24"><path d="M7 3.5 3 7.5l4 4M3 7.5h12M17 12.5l4 4-4 4M21 16.5H9"/></symbol>
+  <symbol id="i-phoneloc" viewBox="0 0 24 24"><rect x="3.5" y="2.5" width="11" height="19" rx="2"/><path d="M7.5 18h3"/><path d="M18.5 8.5a3 3 0 0 0-3 3c0 2.3 3 5.2 3 5.2s3-2.9 3-5.2a3 3 0 0 0-3-3z"/><path d="M18.5 11.5h.01"/></symbol>
+  <symbol id="i-shieldsearch" viewBox="0 0 24 24"><path d="M10.5 21C6.4 19.8 3.5 16.2 3.5 11.8V5.6L11 2.8l7.5 2.8v4.2"/><circle cx="15.5" cy="15.5" r="3.7"/><path d="m18.2 18.2 3 3"/></symbol>
+  <symbol id="i-facespark" viewBox="0 0 24 24"><circle cx="11" cy="12.5" r="8.2"/><path d="M8.2 11.2h.01M13.8 11.2h.01"/><path d="M8.3 15.4c1.5 1.1 3.9 1.1 5.4 0"/><path d="m19.8 1.8.7 1.6 1.7.7-1.7.7-.7 1.6-.7-1.6-1.7-.7 1.7-.7z"/></symbol>
+  <symbol id="i-stopwatch" viewBox="0 0 24 24"><circle cx="13.5" cy="13.5" r="7.8"/><path d="M13.5 9.5v4l2.6 2"/><path d="M11 2.5h5M13.5 2.5v3.2"/><path d="M1.5 10h3M1 14h3.5M1.5 18h3"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M3 7.5a2 2 0 0 1 2-2h11.5v2"/><rect x="3" y="7.5" width="18" height="13" rx="2"/><path d="M21 12h-3.8a2 2 0 0 0 0 4H21"/></symbol>
+  <symbol id="i-store-pin" viewBox="0 0 24 24"><path d="M12 21.5s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><path d="M9.5 9.5h5M12 7v5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m4.5 12.5 5 5 10-11"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="i-full" viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></symbol>
+
+  <!-- Emotion faces (filled) -->
+  <symbol id="f-happy-g" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="#9AD873" stroke="#1B130E" stroke-width="4"/><path d="M30 42q6-7 12 0M58 42q6-7 12 0" fill="none" stroke="#1B130E" stroke-width="5" stroke-linecap="round"/><path d="M30 60q20 18 40 0" fill="none" stroke="#1B130E" stroke-width="5" stroke-linecap="round"/></symbol>
+  <symbol id="f-angry" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="#F2877C" stroke="#1B130E" stroke-width="4"/><path d="M28 36l14 7M72 36l-14 7" fill="none" stroke="#1B130E" stroke-width="5" stroke-linecap="round"/><circle cx="38" cy="49" r="4.5" fill="#1B130E"/><circle cx="62" cy="49" r="4.5" fill="#1B130E"/><path d="M33 72q17-14 34 0" fill="none" stroke="#1B130E" stroke-width="5" stroke-linecap="round"/></symbol>
+  <symbol id="f-neutral" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="#F6DA62" stroke="#1B130E" stroke-width="4"/><circle cx="36" cy="44" r="5" fill="#1B130E"/><circle cx="64" cy="44" r="5" fill="#1B130E"/><path d="M34 66h32" fill="none" stroke="#1B130E" stroke-width="5" stroke-linecap="round"/></symbol>
+  <symbol id="f-sad" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="#F6CD4A" stroke="#1B130E" stroke-width="4"/><path d="M27 37q6-6 13-4M73 37q-6-6-13-4" fill="none" stroke="#1B130E" stroke-width="4.5" stroke-linecap="round"/><circle cx="37" cy="48" r="4.5" fill="#1B130E"/><circle cx="63" cy="48" r="4.5" fill="#1B130E"/><path d="M35 71q15-12 30 0" fill="none" stroke="#1B130E" stroke-width="5" stroke-linecap="round"/></symbol>
+  <symbol id="f-happy-y" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="#F6CD4A" stroke="#1B130E" stroke-width="4"/><path d="M28 44q7-8 14 0M58 44q7-8 14 0" fill="none" stroke="#1B130E" stroke-width="5" stroke-linecap="round"/><path d="M31 60q19 17 38 0" fill="none" stroke="#1B130E" stroke-width="5" stroke-linecap="round"/></symbol>
+
+  <symbol id="rays" viewBox="0 0 64 64"><path d="M14 30 19 6M29 38 46 20M35 54 58 46" fill="none" stroke="#FFA21C" stroke-width="7.5" stroke-linecap="round"/></symbol>
+</svg>
+
+<div class="viewport">
+<div class="stage" id="stage" data-dir="fwd">
+  <div class="ambient" aria-hidden="true"><i></i><i></i><i></i></div>
+
+  <!-- ================= 01 · COVER ================= -->
+  <section class="slide s-cover" data-title="Cover">
+    <div class="art rv-fade" style="--d:0"><img src="assets/img/hero.jpg" alt=""></div>
+    <div class="cover-center">
+      <img class="logo rv-s" style="--d:1" src="assets/img/guardian-logo.png" alt="guardian">
+      <svg class="swoosh" viewBox="0 0 760 48" aria-hidden="true"><path d="M14 42Q380-6 746 38" fill="none" stroke="url(#swg)" stroke-width="11" stroke-linecap="round" pathLength="1"/></svg>
+      <p class="course rv" style="--d:5">INTRODUCTION TO ENTERPRISE INNOVATION</p>
+      <div class="group-pill rv-s" style="--d:7">Group 02</div>
+    </div>
+  </section>
+
+  <!-- ================= 02 · BRAND BACKGROUND ================= -->
+  <section class="slide s-brand" data-title="Brand Background">
+    <div class="grid">
+      <div>
+        <h1 class="h-display split">Brand Background</h1>
+        <p class="sub rv" style="--d:3">Guardian Health &amp; Beauty</p>
+        <ul class="list about rv" style="--d:4">
+          <li>One of Singapore's leading health and beauty retailers. Established in 1972.</li>
+          <li>A one-stop retail destination</li>
+        </ul>
+        <p class="sub rv" style="--d:5">Guardian's main product categories</p>
+        <div class="cats">
+          <div class="cat rv-l" style="--d:6"><b>A</b>Healthcare and pharmaceuticals</div>
+          <div class="cat on rv-l" style="--d:7"><b>B</b>Skincare and derma skincare</div>
+          <div class="cat rv-l" style="--d:8"><b>C</b>Beauty and cosmetics</div>
+          <div class="cat rv-l" style="--d:9"><b>D</b>Personal care and haircare</div>
+          <div class="cat rv-l" style="--d:10"><b>E</b>Baby and household care</div>
+        </div>
+      </div>
+      <div class="visual">
+        <div class="photo rv-img" style="--d:1"><img src="assets/img/oil.jpg" alt="Golden skincare serum on a textured surface"></div>
+        <img class="bottle rv-r" style="--d:3" src="assets/img/dropper.png" alt="Serum dropper bottle">
+        <div class="est rv" style="--d:9"><div class="n">1972</div><div class="l">Established</div></div>
+      </div>
+    </div>
+    <div class="folio"><b>02</b> Group 02</div>
+  </section>
+
+  <!-- ================= 03 · WHY GUARDIAN ================= -->
+  <section class="slide s-why" data-title="Why Guardian?">
+    <div class="bg rv-fade" style="--d:0"><img src="assets/img/oil-pool.jpg" alt=""></div>
+    <header class="hd" style="position:relative"><p class="eyebrow rv">Brand</p><h1 class="h1 split" style="font-size:120px">Why Guardian?</h1></header>
+    <div class="cols">
+      <div>
+        <div class="block rv" style="--d:3">
+          <ul class="list body"><li><b style="color:var(--ink)">Strong local presence:</b> It is described as the No. 1 health and beauty retailer in Singapore, with well over 100 stores island-wide</li></ul>
+        </div>
+        <div class="block">
+          <div class="tag rv" style="--d:4"><b>B</b>Skincare and derma skincare</div>
+          <ul class="list body">
+            <li class="rv" style="--d:5">Skincare is a core category, one of its main categories.</li>
+            <li class="rv" style="--d:6">The flagship store was promoted as having over 8,000 beauty and wellness brands and products.</li>
+            <li class="rv" style="--d:7">Guardian's online store reportedly lists more than 9,000 products. That also covers all categories.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat-tile rv-r" style="--d:4"><div class="n">No.&nbsp;<span class="count" data-to="1">1</span></div><div class="l">health and beauty retailer in Singapore</div></div>
+        <div class="stat-tile rv-r" style="--d:5"><div class="n"><span class="count" data-to="100">100</span>+</div><div class="l">stores island-wide</div></div>
+        <div class="stat-tile rv-r" style="--d:6"><div class="n"><span class="count" data-to="8000">8,000</span>+</div><div class="l">beauty and wellness brands and products at the flagship store</div></div>
+        <div class="stat-tile rv-r" style="--d:7"><div class="n"><span class="count" data-to="9000">9,000</span>+</div><div class="l">products listed on the online store</div></div>
+      </div>
+    </div>
+    <div class="folio"><b>03</b> Group 02</div>
+  </section>
+
+  <!-- ================= 05 · THE SKINCARE INDUSTRY ================= -->
+  <section class="slide s-industry" data-title="The Skincare Industry">
+    <header class="hd" style="margin-bottom:30px"><p class="eyebrow rv">Market Research · Global Market Size</p><h1 class="h1 split">The Skincare Industry</h1></header>
+    <div class="ind-grid">
+      <div class="ind-left">
+        <div class="panel rv" style="--d:2">
+          <div class="panel-t">Skin Care Market Growth</div>
+          <div class="panel-s">Market Size (USD Billion)</div>
+          <svg class="line-chart" viewBox="0 0 840 250" width="836" height="250" aria-label="Skin care market size: USD 122.11 billion in 2025, USD 129.11 billion in 2026, USD 227.13 billion in 2034">
+            <!-- x: 2021→60 … 2034→800 ; y: 100bn→220, 240bn→10 -->
+            <g stroke="rgba(27,19,14,.08)" stroke-width="1"><path d="M60 220H800M60 145H800M60 70H800"/></g>
+            <g font-size="14" fill="#7A6A5E" font-weight="700" text-anchor="end"><text x="50" y="225">100</text><text x="50" y="150">150</text><text x="50" y="75">200</text></g>
+            <path d="M60 10V220H800" fill="none" stroke="#1B130E" stroke-width="2"/>
+            <g font-size="17" fill="#1B130E" font-weight="700" text-anchor="middle">
+              <text x="60" y="246">2021</text><text x="231" y="246">2024</text><text x="288" y="246">2025</text><text x="345" y="246">2026</text><text x="800" y="246">2034</text>
+            </g>
+            <g stroke="#1B130E" stroke-width="2"><path d="M60 220v6M231 220v6M288 220v6M345 220v6M800 220v6"/></g>
+            <path class="rv-fade" style="--d:8" d="M288 187.6C316 184 330 180.8 345 177.3C500 150 650 105 800 45.6V220H288Z" fill="url(#lineFill)"/>
+            <path class="draw" d="M288 187.6C316 184 330 180.8 345 177.3C500 150 650 105 800 45.6" fill="none" stroke="#F26A1F" stroke-width="4.5" stroke-linecap="round" pathLength="1"/>
+            <g class="pop" style="--i:0"><circle cx="288" cy="187.6" r="8" fill="#fff" stroke="#F26A1F" stroke-width="4"/></g>
+            <g class="pop" style="--i:1"><circle cx="345" cy="177.3" r="8" fill="#FFB547" stroke="#fff" stroke-width="3"/></g>
+            <g class="pop" style="--i:2"><circle cx="800" cy="45.6" r="9" fill="#F26A1F" stroke="#fff" stroke-width="3"/></g>
+            <g class="pop" style="--i:3" font-size="16" font-weight="800" fill="#1B130E"><text x="250" y="168" text-anchor="middle">122.11</text><text x="372" y="160" text-anchor="middle">129.11</text><text x="790" y="30" text-anchor="end">227.13</text></g>
+          </svg>
+        </div>
+        <div class="ind-mini">
+          <div class="panel rv" style="--d:4">
+            <div class="panel-t">Global Market Size</div>
+            <div class="msize" style="margin-top:14px">
+              <div class="m"><div class="v">USD <span class="count" data-to="122.11" data-dec="2">122.11</span> BILLION</div><div class="y">2025</div></div>
+              <div class="m"><div class="v">USD <span class="count" data-to="129.11" data-dec="2">129.11</span> BILLION</div><div class="y">2026</div></div>
+              <div class="m big"><div class="v">USD <span class="count" data-to="227.13" data-dec="2">227.13</span> BILLION</div><div class="y">2034</div></div>
+            </div>
+          </div>
+          <div class="panel rv" style="--d:5">
+            <div class="panel-t">Largest Market Region</div>
+            <div class="region" style="margin-top:14px">
+              <svg viewBox="0 0 200 120" aria-hidden="true" style="width:100%">
+                <!-- stylised dot-grid world, Asia Pacific highlighted -->
+                <g fill="#E8DDD3">
+                  <circle cx="30" cy="35" r="18"/><circle cx="48" cy="28" r="14"/><circle cx="40" cy="55" r="12"/><circle cx="52" cy="80" r="10"/><circle cx="56" cy="98" r="8"/>
+                  <circle cx="95" cy="30" r="12"/><circle cx="100" cy="58" r="14"/><circle cx="104" cy="82" r="10"/>
+                </g>
+                <g fill="#F26A1F"><circle cx="130" cy="34" r="16"/><circle cx="152" cy="45" r="15"/><circle cx="140" cy="64" r="10"/><circle cx="160" cy="74" r="7"/><circle cx="172" cy="96" r="11"/></g>
+              </svg>
+              <div class="rv-badge"><div class="t">Asia Pacific</div><div class="v">USD 129.11 BILLION</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="panel rv" style="--d:3">
+          <div class="panel-t">Global Beauty Products Market</div>
+          <div class="panel-s">Market breakdown by category · 2023</div>
+          <div class="bars" style="--label-w:200px; --max:44">
+            <div class="bar-row" style="--i:0"><span class="bar-label">Skincare</span><div class="bar-track" style="--v:40"><div class="bar-fill" style="--c:linear-gradient(90deg,#F26A1F,#F58A45)"></div><span class="bar-val">40%</span></div></div>
+            <div class="bar-row" style="--i:1"><span class="bar-label">Hair care</span><div class="bar-track" style="--v:21"><div class="bar-fill" style="--c:#F7A36B"></div><span class="bar-val">21%</span></div></div>
+            <div class="bar-row" style="--i:2"><span class="bar-label">Makeup</span><div class="bar-track" style="--v:17"><div class="bar-fill" style="--c:#F9BE91"></div><span class="bar-val">17%</span></div></div>
+            <div class="bar-row" style="--i:3"><span class="bar-label">Perfumes</span><div class="bar-track" style="--v:12"><div class="bar-fill" style="--c:#FBD3B4"></div><span class="bar-val">12%</span></div></div>
+            <div class="bar-row" style="--i:4"><span class="bar-label">Hygiene products</span><div class="bar-track" style="--v:10"><div class="bar-fill" style="--c:#E7D9CD"></div><span class="bar-val">10%</span></div></div>
+          </div>
+        </div>
+        <ul class="list ind-notes">
+          <li class="rv" style="--d:6">The Skin Care market is valued at US$129.11bn in 2026 and is expected to grow each year, up to US$227.13bn in 2034</li>
+          <li class="rv" style="--d:7">Skin Care is the largest segment within the broader beauty market, accounting for roughly 40% to 44% of global beauty revenue</li>
+          <li class="rv" style="--d:8">Asia Pacific makes up a sizeable portion of this industry, holding the largest share of market demand (51.4%)</li>
+          <li class="rv" style="--d:9">With a CAGR of 7.32%, this is a solid figure and means the industry is growing at a steady rate</li>
+        </ul>
+      </div>
+    </div>
+    <p class="source">Adapted from Fortune Business Insights (2026) &amp; Statista (2026)</p>
+    <div class="folio"><b>04</b> Group 02</div>
+  </section>
+
+  <!-- ================= 06 · WHERE GUARDIAN SITS ================= -->
+  <section class="slide s-sits" data-title="Where Guardian Sits">
+    <header class="hd" style="margin-bottom:26px"><p class="eyebrow rv">Market Research · Singapore</p><h1 class="h1 split" style="font-size:76px">Where Guardian Sits</h1></header>
+    <div class="sits">
+      <div class="col">
+        <div>
+          <div class="panel-t rv" style="--d:2">Guardian at a Glance</div>
+          <div class="glance" style="margin-top:12px">
+            <div class="card orange rv-s" style="--d:3"><div class="n"><span class="count" data-to="114">114</span><small>stores</small></div><div class="l">vs Watsons’ 96<br>vs Sephora’s 11</div></div>
+            <div class="card orange rv-s" style="--d:4"><div class="n">~$<span class="count" data-to="20.8" data-dec="1">20.8</span>&thinsp;m</div><div class="l">estimated annual revenue (FY2025)<sup>4</sup></div></div>
+            <div class="card orange rv-s" style="--d:5"><div class="n">+<span class="count" data-to="9">9</span>%</div><div class="l">SE Asia like-for-like sales (H1 2026)<sup>5</sup></div></div>
+          </div>
+        </div>
+        <div class="panel rv" style="--d:6; padding:22px 26px 8px">
+          <div class="panel-t" style="margin-bottom:14px">How Guardian Edges the Competition</div>
+          <table class="edge">
+            <thead><tr><th>Edge</th><th>Guardian</th><th>Competitor Shortfall</th></tr></thead>
+            <tbody>
+              <tr><td>Reach</td><td>The most physical stores out of its direct competitors (114)</td><td>Sephora focuses on prestige, not everyday-convenience</td></tr>
+              <tr><td>Trusted Advice</td><td>In-store pharmacists, NHG health tie-up, tailored product range for Asian skin</td><td>Pharmacies in 33 of 96 Watsons stores, with none in Sephora stores</td></tr>
+              <tr><td>One-stop Breadth</td><td>Skincare, pharmacy, supplements, baby and men’s grooming</td><td>Sephora only contains beauty-centric products</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="col">
+        <div class="panel rv" style="--d:3; padding:22px 26px">
+          <div class="panel-t" style="margin-bottom:16px">Where Singaporeans Purchase Skincare Products From</div>
+          <div class="bars" style="--max:60; --bar-h:30px">
+            <div class="bar-row" style="--i:0"><span class="bar-label">Watsons</span><div class="bar-track" style="--v:53.07"><div class="bar-fill"></div><span class="bar-val">53.07%</span></div></div>
+            <div class="bar-row" style="--i:1"><span class="bar-label">Sephora</span><div class="bar-track" style="--v:49.40"><div class="bar-fill"></div><span class="bar-val">49.40%</span></div></div>
+            <div class="bar-row" style="--i:2"><span class="bar-label" style="color:var(--orange)">Guardian</span><div class="bar-track" style="--v:43.73"><div class="bar-fill" style="--c:var(--orange)"></div><span class="bar-val" style="color:var(--orange)">43.73%</span></div></div>
+            <div class="bar-row" style="--i:3"><span class="bar-label">Shopee</span><div class="bar-track" style="--v:30.22"><div class="bar-fill"></div><span class="bar-val">30.22%</span></div></div>
+            <div class="bar-row" style="--i:4"><span class="bar-label">Sephora Online</span><div class="bar-track" style="--v:29.49"><div class="bar-fill"></div><span class="bar-val">29.49%</span></div></div>
+          </div>
+        </div>
+        <div class="card orange gaps rv" style="--d:7">
+          <div class="panel-t" style="margin-bottom:14px; font-size:24px">Gaps Within Guardian</div>
+          <ul class="list">
+            <li><b>Promo depth:</b> Guardian runs about 20% discounts on select brands 2-3 times a month. Watsons runs member sales at 25-40% off brands such as Cetaphil<sup>7</sup></li>
+            <li><b>Online scale:</b> US$15m (2025) vs Watsons’ US$234m (2025) and Sephora’s US$5.6bn (2025)<sup>8</sup></li>
+            <li><b>Staff help is hard to scale:</b> MOM lists shop assistants among the top non-PMET vacancies in Singapore<sup>9</sup></li>
+            <li><b>Complex matching:</b> Four types of skincare concerns are each cited by 53-62% of shoppers, yet only 22% discover suitable products via retailer sites/apps<sup>10</sup></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <p class="source">Sources: <sup>1</sup>Guardian Singapore (2026); <sup>2</sup>Watsons Singapore (2026); <sup>3</sup>Sephora Singapore (2026); <sup>4</sup>ZoomInfo (2026); <sup>5</sup>The Business Times (2026); <sup>6</sup>GCI (2020); <sup>7</sup>ShopBack (2026); <sup>8</sup>ecommerceDB (2026); <sup>9</sup>MOM (2025); <sup>10</sup>YouGov (2024)</p>
+    <div class="folio"><b>05</b> Group 02</div>
+  </section>
+
+  <!-- ================= 07 · PROBLEMS WE NOTICED ================= -->
+  <section class="slide s-noticed" data-title="Problems We Noticed">
+    <div class="bg rv-img" style="--d:0"><img src="assets/img/bottles.jpg" alt=""></div>
+    <header class="hd" style="position:relative; margin-bottom:36px"><p class="eyebrow rv">Problem Discovery</p><h1 class="h1 split">Problems We Noticed</h1></header>
+    <div class="problems">
+      <div class="prob rv-l" style="--d:3"><div class="num">1</div><div><h3>Product Overload &amp; Decision Fatigue</h3><ul class="list"><li>Guardian offers an extensive range of skincare brands, products and formulations.</li><li>Consumers feel overwhelmed and struggle to narrow down suitable options.</li><li>Similar product claims can make it difficult to distinguish between products.</li></ul></div></div>
+      <div class="prob rv-l" style="--d:5"><div class="num">2</div><div><h3>Lack of Product Understanding &amp; Differentiation</h3><ul class="list"><li>Consumers struggle to identify products targeting their skin types and concerns.</li><li>May not understand ingredient functions, formulation differences or product suitability.</li></ul></div></div>
+      <div class="prob rv-l" style="--d:7"><div class="num">3</div><div><h3>Limitations of In-store Staff Assistance</h3><ul class="list"><li>Insufficient staff available to assist customers, especially during peak hours.</li><li>Staff may have varying levels of skincare and product knowledge.</li></ul></div></div>
+    </div>
+    <div class="folio"><b>06</b> Group 02</div>
+  </section>
+
+  <!-- ================= 08 · THE PROBLEM ================= -->
+  <section class="slide s-problem" data-title="The Problem">
+    <div class="glow" aria-hidden="true"></div>
+    <header class="hd" style="position:relative"><p class="eyebrow rv">Initial Problem Statement</p><h1 class="h1 split">The Problem</h1></header>
+    <div class="statement">
+      <span class="qm rv-s" style="--d:2">“</span>
+      <p class="split" data-wbase="8">How might we help Guardian customers identify and select suitable skincare products based on their skin types and concerns while reducing their reliance on in-store staff assistance?</p>
+    </div>
+    <div class="folio" style="color:rgba(255,255,255,.4)"><b>07</b> Group 02</div>
+  </section>
+
+  <!-- ================= 09 · COMPETITOR ANALYSIS ================= -->
+  <section class="slide s-comp" data-title="Competitor Analysis">
+    <header class="hd" style="margin-bottom:30px"><p class="eyebrow rv">The Market</p><h1 class="h1 split">The Market: Competitor Analysis</h1></header>
+    <table class="cmp">
+      <thead><tr><th></th><th class="g rv" style="--d:2">Guardian</th><th class="rv" style="--d:3">Watsons</th><th class="rv" style="--d:4">Unity</th></tr></thead>
+      <tbody>
+        <tr class="rv" style="--d:4"><th>Number of Stores</th><td class="g"><span class="stores">110+</span> stores</td><td><span class="stores">90+</span> stores</td><td><span class="stores">90+</span> stores</td></tr>
+        <tr class="rv" style="--d:5"><th>24-Hour Physical Store</th><td class="g"><span class="yes" aria-label="Yes"><svg><use href="#i-check"/></svg></span></td><td><span class="no" aria-label="No"><svg><use href="#i-x"/></svg></span></td><td><span class="yes" aria-label="Yes"><svg><use href="#i-check"/></svg></span></td></tr>
+        <tr class="rv" style="--d:6"><th>Self-checkout Kiosk</th><td class="g"><span class="yes" aria-label="Yes"><svg><use href="#i-check"/></svg></span></td><td><span class="yes" aria-label="Yes"><svg><use href="#i-check"/></svg></span></td><td><span class="no" aria-label="No"><svg><use href="#i-x"/></svg></span></td></tr>
+        <tr class="rv" style="--d:7"><th>Facial Recognition Technology</th><td class="g"><span class="no" aria-label="No"><svg><use href="#i-x"/></svg></span></td><td><span class="yes" aria-label="Yes"><svg><use href="#i-check"/></svg></span></td><td><span class="no" aria-label="No"><svg><use href="#i-x"/></svg></span></td></tr>
+      </tbody>
+    </table>
+    <div class="summary rv" style="--d:9"><strong>Summary:</strong><span>Guardian has the <u>most number of stores</u> and there are 24/7 stores. They <u>do not have sufficient technologies</u> to help customers <u>determine their own skincare product</u>, but they do have self-checkout kiosk which shows potential in them wanting customers to <u>reduce reliance on in-store staff assistance</u>.</span></div>
+    <div class="folio"><b>08</b> Group 02</div>
+  </section>
+
+  <!-- ================= 10 · STAKEHOLDER ANALYSIS ================= -->
+  <section class="slide s-stake" data-title="Stakeholder Analysis">
+    <div class="layout">
+      <header class="hd"><p class="eyebrow rv">The Market</p><h1 class="h1 split">The Market: Stakeholder Analysis</h1></header>
+      <div class="matrix">
+        <div class="quad q1 rv-fade" style="--d:1"></div><div class="quad q2 rv-fade" style="--d:2"></div><div class="quad q3 rv-fade" style="--d:3"></div><div class="quad q4 rv-fade" style="--d:4"></div>
+        <svg class="axis" viewBox="0 0 1080 860" aria-hidden="true">
+          <defs><marker id="arr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1B130E"/></marker></defs>
+          <path class="draw" style="--i:1" d="M540 800V70" stroke="#1B130E" stroke-width="3" fill="none" pathLength="1" marker-end="url(#arr)"/>
+          <path class="draw" style="--i:2" d="M70 435H1010" stroke="#1B130E" stroke-width="3" fill="none" pathLength="1" marker-end="url(#arr)"/>
+        </svg>
+        <div class="ax-l rv" style="--d:5; left:540px; top:6px; transform:translateX(-50%)">Most Influence</div>
+        <div class="ax-l rv" style="--d:5; left:540px; top:812px; transform:translateX(-50%)">Least Influence</div>
+        <div class="ax-l rv" style="--d:6; left:0; top:400px">Less Impacted<br>Upon</div>
+        <div class="ax-l rv" style="--d:6; right:0; top:400px">Most Impacted<br>Upon</div>
+        <div class="node rv-s" style="--d:8; left:831px; top:200px"><i></i>DFI Retail Group</div>
+        <div class="node rv-s" style="--d:9; left:690px; top:330px"><i></i>Brand Partners</div>
+        <div class="node rv-s" style="--d:10; left:360px; top:330px"><i></i>Guardian Pharmacist</div>
+        <div class="node rv-s" style="--d:11; left:350px; top:540px"><i></i>Guardian Retail Staff</div>
+        <div class="node rv-s" style="--d:12; left:850px; top:640px"><i></i>Customers</div>
+      </div>
+    </div>
+    <div class="folio"><b>09</b> Group 02</div>
+  </section>
+
+  <!-- ================= 04 · USER PERSONA ================= -->
+  <section class="slide s-persona" data-title="User Persona">
+    <header class="hd" style="margin-bottom:20px"><p class="eyebrow rv">Persona</p><h1 class="h1 split">User Persona</h1></header>
+    <div class="persona-top">
+      <div class="avatar rv-s" style="--d:2"><div class="blob"></div><img src="assets/img/chloe.jpg" alt="Portrait of persona Chloe"></div>
+      <div class="persona-id">
+        <div class="name rv" style="--d:3">Confused Chloe</div>
+        <div class="pill rv" style="--d:4">The Unsure Skincare Shopper</div>
+        <div class="facts">
+          <div class="fact rv-l" style="--d:5"><svg class="ic"><use href="#i-user"/></svg><span><b>Age:</b> 21</span></div>
+          <div class="fact rv-l" style="--d:6"><svg class="ic"><use href="#i-cap"/></svg><span><b>Occupation:</b> Student</span></div>
+          <div class="fact rv-l" style="--d:7"><svg class="ic"><use href="#i-pin"/></svg><span><b>Location:</b> Singapore</span></div>
+          <div class="fact rv-l" style="--d:8"><svg class="ic"><use href="#i-sparkle"/></svg><span><b>Skincare Knowledge:</b> Beginner</span></div>
+        </div>
+      </div>
+      <div class="quote-card rv-r" style="--d:5"><span class="qm o">“</span><p>I want to find skincare products that actually suit my skin without wasting time or money.</p><span class="qm c">”</span></div>
+    </div>
+    <div class="persona-cards">
+      <div class="pcard rv" style="--d:8"><h3><span class="ic-badge"><svg class="ic"><use href="#i-target"/></svg></span>Goals</h3><ul class="list"><li>Find suitable skincare products</li><li>Stay within my budget</li></ul></div>
+      <div class="pcard rv" style="--d:9"><h3><span class="ic-badge"><svg class="ic"><use href="#i-warn"/></svg></span>Pain Points</h3><ul class="list"><li>Overwhelmed by too many product options</li><li>Unsure which products suit my skin type</li></ul></div>
+      <div class="pcard rv" style="--d:10"><h3><span class="ic-badge"><svg class="ic"><use href="#i-bulb"/></svg></span>Needs</h3><ul class="list"><li>Personalised recommendations</li><li>Simple product comparisons</li><li>Clear and trustworthy guidance</li></ul></div>
+    </div>
+    <div class="folio"><b>10</b> Group 02</div>
+  </section>
+
+  <!-- ================= 11 · CUSTOMER JOURNEY MAP ================= -->
+  <section class="slide s-map" data-title="Customer Journey Map">
+    <header class="hd"><p class="eyebrow rv">Customer Journey · tap a stage to focus</p><h1 class="h1 split">Customer Journey Map – Guardian Skincare Shopping</h1></header>
+    <div class="jmap" id="jmap" style="row-gap:10px">
+      <div></div>
+      <div class="jstage rv-l" data-col="0" style="--d:2; --sc:#F58A45">Awareness</div>
+      <div class="jstage rv-l" data-col="1" style="--d:3; --sc:#1B130E">Consideration</div>
+      <div class="jstage rv-l" data-col="2" style="--d:4; --sc:#F26A1F">Purchase</div>
+      <div class="jstage rv-l" data-col="3" style="--d:5; --sc:#1B130E">Service</div>
+      <div class="jstage rv-l" data-col="4" style="--d:6; --sc:#F58A45">Loyalty</div>
+
+      <div class="jrow-l rv" style="--d:3">Customer Actions</div>
+      <div class="jcell act rv" data-c="0" style="--d:4">Visits Guardian to look for skincare products</div>
+      <div class="jcell act rv" data-c="1" style="--d:5">Explores different brands and compares products</div>
+      <div class="jcell act rv" data-c="2" style="--d:6">Evaluates the options and selects a suitable product</div>
+      <div class="jcell act rv" data-c="3" style="--d:7">Seeks usage advice or further recommendations (if needed)</div>
+      <div class="jcell act rv" data-c="4" style="--d:8">Uses the product and decides whether to repurchase or try other products</div>
+
+      <div class="jrow-l rv" style="--d:5">Touchpoints</div>
+      <div class="jcell tp rv" data-c="0" style="--d:6">Store entrance, promotions and displays</div>
+      <div class="jcell tp rv" data-c="1" style="--d:7">Product shelves, product labels and packaging</div>
+      <div class="jcell tp rv" data-c="2" style="--d:8">Checkout counter and payment</div>
+      <div class="jcell tp rv" data-c="3" style="--d:9">In-store staff (or self-service kiosk)</div>
+      <div class="jcell tp rv" data-c="4" style="--d:10">Product results, member promotions and follow-up offers (e.g. Guardian card)</div>
+
+      <div class="jrow-l rv" style="--d:7">Customer Experience</div>
+      <div class="jexp">
+        <svg viewBox="0 0 1464 150" aria-label="Customer experience: happy at Awareness, angry at Consideration, neutral at Purchase, worried at Service, happy at Loyalty">
+          <defs><linearGradient id="moodLine" x1="0" x2="1"><stop offset="0" stop-color="#7CC35A"/><stop offset=".25" stop-color="#E9655A"/><stop offset=".5" stop-color="#E9B23A"/><stop offset=".75" stop-color="#E9A23A"/><stop offset="1" stop-color="#F2B33A"/></linearGradient></defs>
+          <line x1="141.6" y1="0" x2="141.6" y2="150" stroke="rgba(27,19,14,.07)" stroke-width="2" stroke-dasharray="4 6"/><line x1="436.8" y1="0" x2="436.8" y2="150" stroke="rgba(27,19,14,.07)" stroke-width="2" stroke-dasharray="4 6"/><line x1="732" y1="0" x2="732" y2="150" stroke="rgba(27,19,14,.07)" stroke-width="2" stroke-dasharray="4 6"/><line x1="1027.2" y1="0" x2="1027.2" y2="150" stroke="rgba(27,19,14,.07)" stroke-width="2" stroke-dasharray="4 6"/><line x1="1322.4" y1="0" x2="1322.4" y2="150" stroke="rgba(27,19,14,.07)" stroke-width="2" stroke-dasharray="4 6"/>
+          <path class="draw" style="--i:2" d="M141.6 40 C289.2 40 289.2 112 436.8 112 C584.4 112 584.4 76 732 76 C879.6 76 879.6 100 1027.2 100 C1174.8 100 1174.8 44 1322.4 44" fill="none" stroke="url(#moodLine)" stroke-width="5" stroke-linecap="round" pathLength="1"/>
+          <g class="pop" data-c="0" style="--i:0"><use href="#f-happy-g" x="103.6" y="2" width="76" height="76"/></g><g class="pop" data-c="1" style="--i:1"><use href="#f-angry" x="398.8" y="74" width="76" height="76"/></g><g class="pop" data-c="2" style="--i:2"><use href="#f-neutral" x="694" y="38" width="76" height="76"/></g><g class="pop" data-c="3" style="--i:3"><use href="#f-sad" x="989.2" y="62" width="76" height="76"/></g><g class="pop" data-c="4" style="--i:4"><use href="#f-happy-y" x="1284.4" y="6" width="76" height="76"/></g>
+        </svg>
+      </div>
+
+      <div class="jrow-l rv" style="--d:9">Pain Points</div>
+      <div class="jcell pain rv" data-c="0" style="--d:10">Unsure which skincare products suit their skin type and concerns</div>
+      <div class="jcell pain rv" data-c="1" style="--d:11">Overwhelmed by too many options and unfamiliar ingredients</div>
+      <div class="jcell pain rv" data-c="2" style="--d:12">Lacks confidence in choosing the right product</div>
+      <div class="jcell pain rv" data-c="3" style="--d:13">Staff may be busy with cashiering or restocking, making it hard to get help</div>
+      <div class="jcell pain rv" data-c="4" style="--d:14">May purchase an unsuitable product or leave without buying again</div>
+
+      <div class="jrow-l rv" style="--d:11">Solutions (Opportunities)</div>
+      <div class="jcell sol rv" data-c="0" style="--d:12">Provide clear guidance to help customers identify their skincare needs</div>
+      <div class="jcell sol rv" data-c="1" style="--d:13">Introduce a skincare kiosk to narrow down suitable options</div>
+      <div class="jcell sol rv" data-c="2" style="--d:14">Show personalised recommendations, product benefits and comparisons</div>
+      <div class="jcell sol rv" data-c="3" style="--d:15">Offer a self-service recommendation kiosk for instant and personalised advice</div>
+      <div class="jcell sol rv" data-c="4" style="--d:16">Display product location and alternatives to increase repurchase confidence</div>
+    </div>
+    <div class="folio"><b>11</b> Group 02</div>
+  </section>
+
+  <!-- ================= 12–16 · JOURNEY STAGES ================= -->
+  <section class="slide s-stage" data-title="Awareness" data-stage="0">
+    <div class="rail" style="--k:0"><i class="ind"></i><span class="on">Awareness</span><span>Consideration</span><span>Purchase</span><span>Service</span><span>Loyalty</span></div>
+    <p class="stage-no rv">Stage 01 / 05</p>
+    <h1 class="h1 split">Awareness</h1>
+    <div class="st-top">
+      <div class="st-act rv-l" style="--d:2"><div class="lab"><svg class="ic"><use href="#i-bag"/></svg>Customer Actions</div><p>Visits Guardian to discover skincare products.</p></div>
+      <div><p class="tps-lab rv" style="--d:3">Touchpoints</p>
+        <div class="tps" style="--n:4">
+          <div class="tp rv" style="--d:4"><div class="art"><svg class="ic"><use href="#i-store"/></svg></div><p>Store entrance</p></div>
+          <div class="tp rv" style="--d:5"><div class="art"><svg class="ic"><use href="#i-poster"/></svg></div><p>Promotional posters</p></div>
+          <div class="tp rv" style="--d:6"><div class="art"><svg class="ic"><use href="#i-shelf"/></svg></div><p>Skincare aisle displays</p></div>
+          <div class="tp rv" style="--d:7"><div class="art"><svg class="ic"><use href="#i-percent"/></svg></div><p>Product offers and stands</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="st-bot">
+      <div class="exp rv" style="--d:8"><svg class="face"><use href="#f-happy-g"/></svg><div><div class="t">Customer Experience</div></div></div>
+      <div class="box pain rv" style="--d:9"><h4><svg class="ic"><use href="#i-warn"/></svg>Pain Points</h4><p>Unsure which products suit their skin type and concerns.</p></div>
+      <div class="box opp rv" style="--d:10"><h4><svg class="ic"><use href="#i-bulb"/></svg>Opportunity</h4><p>Provide clear guidance through an AI skincare recommendation kiosk.</p></div>
+    </div>
+    <div class="folio"><b>12</b> Group 02</div>
+  </section>
+
+  <section class="slide s-stage" data-title="Consideration" data-stage="1">
+    <div class="rail" style="--k:1"><i class="ind"></i><span>Awareness</span><span class="on">Consideration</span><span>Purchase</span><span>Service</span><span>Loyalty</span></div>
+    <p class="stage-no rv">Stage 02 / 05</p>
+    <h1 class="h1 split">Consideration</h1>
+    <div class="st-top">
+      <div class="st-act rv-l" style="--d:2"><div class="lab"><svg class="ic"><use href="#i-bag"/></svg>Customer Actions</div><p>Explores different brands and compares products.</p></div>
+      <div><p class="tps-lab rv" style="--d:3">Touchpoints</p>
+        <div class="tps" style="--n:3">
+          <div class="tp rv" style="--d:4"><div class="art"><svg class="ic"><use href="#i-shelf"/></svg></div><p>Product shelves</p></div>
+          <div class="tp rv" style="--d:5"><div class="art"><svg class="ic"><use href="#i-label"/></svg></div><p>Product labels</p></div>
+          <div class="tp rv" style="--d:6"><div class="art"><svg class="ic"><use href="#i-box"/></svg></div><p>Product packaging</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="st-bot">
+      <div class="exp rv" style="--d:8"><svg class="face"><use href="#f-angry"/></svg><div><div class="t">Customer Experience</div></div></div>
+      <div class="box pain rv" style="--d:9"><h4><svg class="ic"><use href="#i-warn"/></svg>Pain Points</h4><p>Overwhelmed by too many options and unfamiliar ingredients.</p></div>
+      <div class="box opp rv" style="--d:10"><h4><svg class="ic"><use href="#i-bulb"/></svg>Opportunity</h4><p>Introduce a skincare kiosk to narrow down suitable options.</p></div>
+    </div>
+    <div class="folio"><b>13</b> Group 02</div>
+  </section>
+
+  <section class="slide s-stage" data-title="Purchase" data-stage="2">
+    <div class="rail" style="--k:2"><i class="ind"></i><span>Awareness</span><span>Consideration</span><span class="on">Purchase</span><span>Service</span><span>Loyalty</span></div>
+    <p class="stage-no rv">Stage 03 / 05</p>
+    <h1 class="h1 split">Purchase</h1>
+    <div class="st-top">
+      <div class="st-act rv-l" style="--d:2"><div class="lab"><svg class="ic"><use href="#i-bag"/></svg>Customer Actions</div><p>Selects and purchases suitable skincare products.</p></div>
+      <div><p class="tps-lab rv" style="--d:3">Touchpoints</p>
+        <div class="tps" style="--n:4">
+          <div class="tp rv" style="--d:4"><div class="art"><svg class="ic"><use href="#i-basket"/></svg></div><p>Add to basket</p></div>
+          <div class="tp rv" style="--d:5"><div class="art"><svg class="ic"><use href="#i-register"/></svg></div><p>Checkout counter</p></div>
+          <div class="tp rv" style="--d:6"><div class="art"><svg class="ic"><use href="#i-card"/></svg></div><p>Payment (card / e-wallet)</p></div>
+          <div class="tp rv" style="--d:7"><div class="art"><svg class="ic"><use href="#i-bag"/></svg></div><p>Product collection</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="st-bot">
+      <div class="exp rv" style="--d:8"><svg class="face"><use href="#f-neutral"/></svg><div><div class="t">Customer Experience</div></div></div>
+      <div class="box pain rv" style="--d:9"><h4><svg class="ic"><use href="#i-warn"/></svg>Pain Points</h4><p>Uncertain if the product will work for their skin concerns.</p></div>
+      <div class="box opp rv" style="--d:10"><h4><svg class="ic"><use href="#i-bulb"/></svg>Opportunity</h4><p>Provide personalised recommendations and product info at the point of purchase.</p></div>
+    </div>
+    <div class="folio"><b>14</b> Group 02</div>
+  </section>
+
+  <section class="slide s-stage" data-title="Service" data-stage="3">
+    <div class="rail" style="--k:3"><i class="ind"></i><span>Awareness</span><span>Consideration</span><span>Purchase</span><span class="on">Service</span><span>Loyalty</span></div>
+    <p class="stage-no rv">Stage 04 / 05</p>
+    <h1 class="h1 split">Service</h1>
+    <div class="st-top">
+      <div class="st-act rv-l" style="--d:2"><div class="lab"><svg class="ic"><use href="#i-bag"/></svg>Customer Actions</div><p>Seeks assistance or advice on skincare products and concerns.</p></div>
+      <div><p class="tps-lab rv" style="--d:3">Touchpoints</p>
+        <div class="tps" style="--n:4">
+          <div class="tp rv" style="--d:4"><div class="art"><svg class="ic"><use href="#i-staff"/></svg></div><p>In-store staff assistance</p></div>
+          <div class="tp rv" style="--d:5"><div class="art"><svg class="ic"><use href="#i-kiosk"/></svg></div><p>AI skincare recommendation kiosk</p></div>
+          <div class="tp rv" style="--d:6"><div class="art"><svg class="ic"><use href="#i-chat"/></svg></div><p>Product advice and clarification</p></div>
+          <div class="tp rv" style="--d:7"><div class="art"><svg class="ic"><use href="#i-support"/></svg></div><p>Post-purchase support (e.g. returns, usage)</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="st-bot">
+      <div class="exp rv" style="--d:8"><svg class="face"><use href="#f-sad"/></svg><div><div class="t">Customer Experience</div></div></div>
+      <div class="box pain rv" style="--d:9"><h4><svg class="ic"><use href="#i-warn"/></svg>Pain Points</h4><p>May feel unsure or hesitant to ask for help, especially during busy periods.</p></div>
+      <div class="box opp rv" style="--d:10"><h4><svg class="ic"><use href="#i-bulb"/></svg>Opportunity</h4><p>Provide accessible and consistent support, such as an AI kiosk, to offer quick and reliable advice.</p></div>
+    </div>
+    <div class="folio"><b>15</b> Group 02</div>
+  </section>
+
+  <section class="slide s-stage" data-title="Loyalty" data-stage="4">
+    <div class="rail" style="--k:4"><i class="ind"></i><span>Awareness</span><span>Consideration</span><span>Purchase</span><span>Service</span><span class="on">Loyalty</span></div>
+    <p class="stage-no rv">Stage 05 / 05</p>
+    <h1 class="h1 split">Loyalty</h1>
+    <div class="st-top">
+      <div class="st-act rv-l" style="--d:2"><div class="lab"><svg class="ic"><use href="#i-idcard"/></svg>Customer Actions</div><p>Uses the product and decides whether to repurchase or try other products.</p></div>
+      <div><p class="tps-lab rv" style="--d:3">Touchpoints</p>
+        <div class="tps" style="--n:4">
+          <div class="tp rv" style="--d:4"><div class="art"><svg class="ic"><use href="#i-cart"/></svg></div><p>Product repurchase</p></div>
+          <div class="tp rv" style="--d:5"><div class="art"><svg class="ic"><use href="#i-idcard"/></svg></div><p>Guardian member card</p></div>
+          <div class="tp rv" style="--d:6"><div class="art"><svg class="ic"><use href="#i-burst"/></svg></div><p>Member promotions</p></div>
+          <div class="tp rv" style="--d:7"><div class="art"><svg class="ic"><use href="#i-mail"/></svg></div><p>Follow-up offers</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="st-bot">
+      <div class="exp rv" style="--d:8"><svg class="face"><use href="#f-happy-y"/></svg><div><div class="t">Customer Experience</div></div></div>
+      <div class="box pain rv" style="--d:9"><h4><svg class="ic"><use href="#i-warn"/></svg>Pain Points</h4><p>May purchase an unsuitable product or leave without buying again.</p></div>
+      <div class="box opp rv" style="--d:10"><h4><svg class="ic"><use href="#i-bulb"/></svg>Opportunity</h4><p>Display product location and alternatives to increase repurchase confidence.</p></div>
+    </div>
+    <div class="folio"><b>16</b> Group 02</div>
+  </section>
+
+  <!-- ================= 17 · INTERVIEWS ================= -->
+  <section class="slide s-int" data-title="Interviews">
+    <header class="hd"><p class="eyebrow rv">Primary Research</p><h1 class="h1 split">Interviews</h1></header>
+    <div class="quotes">
+      <figure class="qcard rv" style="--d:3"><span class="mark">“</span><blockquote>"I am not sure if my skin is oily or combination, so I just choose a product based on my own guess."</blockquote><figcaption class="who"><span class="av">M</span><b>Mei Xin, 18</b></figcaption></figure>
+      <figure class="qcard rv" style="--d:4"><span class="mark">“</span><blockquote>"The cheapest product was not necessarily the right one but I did not want to spend too much and waste money, so I find it hard to choose the right product."</blockquote><figcaption class="who"><span class="av">H</span><b>Hafiz, 20</b></figcaption></figure>
+      <figure class="qcard rv" style="--d:5"><span class="mark">“</span><blockquote>"I could not spend long reading the back of every bottle as my child will get impatient and want to walk around."</blockquote><figcaption class="who"><span class="av">P</span><b>Priya, 37</b></figcaption></figure>
+      <figure class="qcard rv" style="--d:6"><span class="mark">“</span><blockquote>"I would use a kiosk only if there is a questionnaire option and the data is not retained without consent."</blockquote><figcaption class="who"><span class="av">K</span><b>Kavitha, 37</b></figcaption></figure>
+    </div>
+    <div class="folio"><b>17</b> Group 02</div>
+  </section>
+
+  <!-- ================= 18 · KEY INSIGHTS ================= -->
+  <section class="slide s-ins" data-title="Key Insights">
+    <img class="bottle rv-r" style="--d:2" src="assets/img/bottle.png" alt="">
+    <header class="hd" style="margin-bottom:22px"><p class="eyebrow rv">Primary Research</p><h1 class="h1 split">Key Insights</h1></header>
+    <div class="ins-meta"><span class="pill rv" style="--d:2">20 RESPONDENTS, AGES 18-47</span><span class="pill rv" style="--d:3">Locations: Bugis Junction, Clementi Mall &amp; ION Orchard</span></div>
+    <div class="ins-grid">
+      <div class="ins rv" style="--d:4; --i:0"><h3>Lack of skincare knowledge</h3><p class="of">7 of 20 respondents</p>
+        <div class="dwrap"><svg class="donut" viewBox="0 0 100 100"><circle class="trk" cx="50" cy="50" r="40" stroke-width="16"/><circle class="val" cx="50" cy="50" r="40" stroke-width="16" pathLength="100" style="--v:35"/></svg><div class="center"><div class="p"><span class="count" data-to="35">35</span>%</div><div class="c">7 (35%)</div></div></div>
+        <div class="legend"><span><i></i>7 (35%)</span><span><i class="o"></i>13 (65%)</span></div></div>
+      <div class="ins rv" style="--d:5; --i:1"><h3>Difficult to compare products</h3><p class="of">9 of 20 respondents</p>
+        <div class="dwrap"><svg class="donut" viewBox="0 0 100 100"><circle class="trk" cx="50" cy="50" r="40" stroke-width="16"/><circle class="val" cx="50" cy="50" r="40" stroke-width="16" pathLength="100" style="--v:45"/></svg><div class="center"><div class="p"><span class="count" data-to="45">45</span>%</div><div class="c">9 (45%)</div></div></div>
+        <div class="legend"><span><i></i>9 (45%)</span><span><i class="o"></i>11 (55%)</span></div></div>
+      <div class="ins rv" style="--d:6; --i:2"><h3>Limited staff guidance</h3><p class="of">13 of 20 respondents</p>
+        <div class="dwrap"><svg class="donut" viewBox="0 0 100 100"><circle class="trk" cx="50" cy="50" r="40" stroke-width="16"/><circle class="val" cx="50" cy="50" r="40" stroke-width="16" pathLength="100" style="--v:65"/></svg><div class="center"><div class="p"><span class="count" data-to="65">65</span>%</div><div class="c">13 (65%)</div></div></div>
+        <div class="legend"><span><i></i>13 (65%)</span><span><i class="o"></i>7 (35%)</span></div></div>
+      <div class="ins rv" style="--d:7; --i:3"><h3>Easy, tailored recommendations wanted</h3><p class="of">15 of 20 respondents</p>
+        <div class="dwrap"><svg class="donut" viewBox="0 0 100 100"><circle class="trk" cx="50" cy="50" r="40" stroke-width="16"/><circle class="val" cx="50" cy="50" r="40" stroke-width="16" pathLength="100" style="--v:75"/></svg><div class="center"><div class="p"><span class="count" data-to="75">75</span>%</div><div class="c">15 (75%)</div></div></div>
+        <div class="legend"><span><i></i>15 (75%)</span><span><i class="o"></i>5 (25%)</span></div></div>
+    </div>
+    <div class="folio"><b>18</b> Group 02</div>
+  </section>
+
+  <!-- ================= 19 · NEEDS STATEMENT ================= -->
+  <section class="slide s-needs" data-title="Needs Statement">
+    <header class="hd" style="margin-bottom:30px"><p class="eyebrow rv">Synthesis</p><h1 class="h1 split">Needs Statement</h1><p class="lead rv" style="--d:3">What Guardian shoppers need, based on our interviews with <b class="hl" style="color:var(--ink)">20 respondents.</b></p></header>
+    <div class="needs">
+      <div class="need rv" style="--d:4">
+        <div class="top"><span class="frac"><span class="count" data-to="7">7</span> / 20</span><p>lack skincare knowledge</p></div>
+        <div class="ill">
+          <svg viewBox="0 0 24 24" class="ic" style="font-size:110px; color:#C98A5E; position:absolute; left:24px; top:40px; stroke-width:1.3"><use href="#i-user"/></svg>
+          <span class="chip" style="right:24px; top:22px">Oily?</span>
+          <span class="chip" style="right:52px; top:76px">Dry?</span>
+          <span class="chip" style="right:18px; top:130px">Combination?</span>
+        </div>
+        <div class="foot"><span class="ic-badge"><svg class="ic"><use href="#i-facescan"/></svg></span><b>Personalised Guidance</b></div>
+      </div>
+      <div class="need rv" style="--d:5">
+        <div class="top"><span class="frac"><span class="count" data-to="9">9</span> / 20</span><p>find it hard to compare products</p></div>
+        <div class="ill">
+          <div style="position:absolute; left:58px; top:28px; width:74px; height:134px; border-radius:16px 16px 22px 22px; background:#D9C8F0; box-shadow:inset 0 -18px 0 rgba(0,0,0,.06)"></div>
+          <div style="position:absolute; right:58px; top:28px; width:74px; height:134px; border-radius:16px 16px 22px 22px; background:#F4E7D6; box-shadow:inset 0 -18px 0 rgba(0,0,0,.06)"></div>
+          <span class="vs" style="left:calc(50% - 31px); top:64px">VS</span>
+        </div>
+        <div class="foot"><span class="ic-badge"><svg class="ic"><use href="#i-scale"/></svg></span><b>Comparison &amp; Value</b></div>
+      </div>
+      <div class="need rv" style="--d:6">
+        <div class="top"><span class="frac"><span class="count" data-to="13">13</span> / 20</span><p>report limited staff guidance</p></div>
+        <div class="ill">
+          <svg viewBox="0 0 24 24" class="ic" style="font-size:72px; color:#BFAE9F; position:absolute; left:20px; top:76px; stroke-width:1.5"><use href="#i-user"/></svg>
+          <svg viewBox="0 0 24 24" class="ic" style="font-size:96px; color:#8C7A6B; position:absolute; left:64px; top:62px; stroke-width:1.5"><use href="#i-user"/></svg>
+          <span class="sign" style="right:26px; top:44px">Staff<br>Busy</span>
+        </div>
+        <div class="foot"><span class="ic-badge"><svg class="ic"><use href="#i-clock"/></svg></span><b>Speed &amp; Independence</b></div>
+      </div>
+      <div class="need rv" style="--d:7">
+        <div class="top"><span class="frac"><span class="count" data-to="15">15</span> / 20</span><p>want easy, tailored recommendations</p></div>
+        <div class="ill">
+          <svg viewBox="0 0 24 24" class="ic" style="font-size:130px; color:#9B83D4; stroke-width:1.2"><use href="#i-kiosk"/></svg>
+          <svg viewBox="0 0 24 24" class="ic" style="font-size:64px; color:#F26A1F; position:absolute; right:30px; bottom:22px; stroke-width:1.8"><use href="#i-shield"/></svg>
+        </div>
+        <div class="foot"><span class="ic-badge"><svg class="ic"><use href="#i-shield"/></svg></span><b>Trust &amp; Privacy</b></div>
+      </div>
+    </div>
+    <div class="need-statement rv" style="--d:9">
+      <span class="ic-badge"><svg class="ic"><use href="#i-target"/></svg></span>
+      <div><p class="k">OUR NEEDS STATEMENT</p><p>Guardian shoppers need a <mark>fast, personalised and trustworthy</mark> way to identify suitable skincare products, so they can make confident and informed purchasing decisions.</p></div>
+    </div>
+    <div class="folio"><b>19</b> Group 02</div>
+  </section>
+
+  <!-- ================= 20 · MAIN OPPORTUNITIES ================= -->
+  <section class="slide s-opps" data-title="Main Opportunities">
+    <header class="hd" style="margin-bottom:34px"><p class="eyebrow rv">Synthesis</p><h1 class="h1 split">Main Opportunities</h1><p class="lead rv" style="--d:3; font-weight:700; color:var(--ink)">Where AI can create the most value for skincare shoppers</p></header>
+    <div class="opps">
+      <div class="opcard rv" style="--d:4"><div class="art"><svg class="ic"><use href="#i-facespark"/></svg></div><div><span class="tagt">PERSONALISED GUIDANCE</span><ul class="list"><li>Skin-type quiz</li><li>Tailored product match</li><li>Easy for beginners</li></ul></div></div>
+      <div class="opcard rv" style="--d:5"><div class="art"><svg class="ic"><use href="#i-compare"/></svg></div><div><span class="tagt">SMARTER COMPARISON</span><ul class="list"><li>Compare ingredients</li><li>See value vs price</li><li>Budget-friendly options</li></ul></div></div>
+      <div class="opcard rv" style="--d:6"><div class="art"><svg class="ic"><use href="#i-phoneloc"/></svg></div><div><span class="tagt">FASTER IN-STORE HELP</span><ul class="list"><li>Instant recommendations</li><li>Shelf location guidance</li><li>Less waiting for staff</li></ul></div></div>
+      <div class="opcard rv" style="--d:7"><div class="art"><svg class="ic"><use href="#i-shieldsearch"/></svg></div><div><span class="tagt">TRUST &amp; TRANSPARENCY</span><ul class="list"><li>Why this product?</li><li>Avoid ingredients</li><li>Consent-based data use</li></ul></div></div>
+    </div>
+    <p class="opp-line rv" style="--d:9"><b>Opportunity:</b> Build a fast, personalised and trustworthy AI <b>skincare assistant.</b></p>
+    <div class="folio"><b>20</b> Group 02</div>
+  </section>
+
+  <!-- ================= 21 · REFINED PROBLEM STATEMENT ================= -->
+  <section class="slide s-refined" data-title="Refined Problem Statement">
+    <img class="bottle rv-r" style="--d:2" src="assets/img/dropper.png" alt="">
+    <header class="hd" style="margin-bottom:34px"><p class="eyebrow rv">Synthesis</p><h1 class="h1 split">Refined Problem Statement</h1><p class="lead rv" style="--d:3">A clearer and research-driven problem based on our <b class="hl" style="color:var(--ink)">key insights.</b></p></header>
+    <div class="refined rv-s" style="--d:3">
+      <span class="qm o">“</span>
+      <p>How might we help Guardian customers <span class="kw" style="--k:0">confidently</span> and <span class="kw" style="--k:1">independently</span> select suitable skincare products through <span class="kw" style="--k:2">quick,</span> <span class="kw" style="--k:3">personalised</span> and <span class="kw" style="--k:4">trustworthy</span> guidance that fits their needs and budget?</p>
+      <span class="qm c">”</span>
+    </div>
+    <div class="pillars">
+      <div class="pillar rv" style="--d:7"><div class="art"><svg class="ic"><use href="#i-facespark"/></svg></div><b>Personalisation</b></div>
+      <div class="pillar rv" style="--d:8"><div class="art"><svg class="ic"><use href="#i-stopwatch"/></svg></div><b>Convenience</b></div>
+      <div class="pillar rv" style="--d:9"><div class="art"><svg class="ic"><use href="#i-wallet"/></svg></div><b>Affordability</b></div>
+      <div class="pillar rv" style="--d:10"><div class="art"><svg class="ic"><use href="#i-shield"/></svg></div><b>Trust</b></div>
+    </div>
+    <div class="folio"><b>21</b> Group 02</div>
+  </section>
+
+  <!-- ================= 22 · CLOSING ================= -->
+  <section class="slide s-close" data-title="Thank You">
+    <div class="art rv-fade" style="--d:0"><img src="assets/img/hero.jpg" alt=""></div>
+    <div class="cover-center close-center">
+      <img class="logo rv" style="--d:1" src="assets/img/guardian-logo-plain.png" alt="guardian">
+      <svg class="swoosh" viewBox="0 0 760 48" aria-hidden="true"><path d="M14 42Q380-6 746 38" fill="none" stroke="url(#swg)" stroke-width="12" stroke-linecap="round" pathLength="1"/></svg>
+      <div class="thanks split">Thank You!<svg class="rays pop" style="--i:1"><use href="#rays"/></svg></div>
+      <div class="questions rv-s" style="--d:8">Any Questions?</div>
+    </div>
+  </section>
+
+</div>
+</div>
+
+<!-- ============ Presenter UI (hidden in PDF) ============ -->
+<div class="ui" aria-label="Presentation controls">
+  <div class="progress"><span id="bar"></span></div>
+  <nav class="controls" aria-label="Slide navigation">
+    <button id="prev" aria-label="Previous slide"><svg viewBox="0 0 24 24"><use href="#i-left"/></svg></button>
+    <div class="counter" id="count" aria-live="polite">01 <em>/ 22</em></div>
+    <button id="next" aria-label="Next slide"><svg viewBox="0 0 24 24"><use href="#i-right"/></svg></button>
+    <button id="fs" aria-label="Toggle fullscreen"><svg viewBox="0 0 24 24"><use href="#i-full"/></svg></button>
+  </nav>
+  <div class="hint">← → / Space to navigate · F fullscreen</div>
+</div>
+
+<script src="js/deck.js"></script>
+</body>
+</html>
