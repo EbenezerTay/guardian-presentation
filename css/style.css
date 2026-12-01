@@ -578,7 +578,7 @@ body.show-ui .hint { opacity: 1; }
 .qcard .who b { font-size: 25px; font-weight: 800; }
 
 /* 18 Key insights */
-.s-ins .bottle { position: absolute; right: -60px; top: -80px; width: 380px; transform: rotate(6deg); filter: drop-shadow(0 30px 40px rgba(110,60,10,.25)); }
+.s-ins .bottle { position: absolute; z-index: 0; right: -30px; top: -10px; width: 280px; transform: rotate(6deg); filter: drop-shadow(0 30px 40px rgba(110,60,10,.25)); }
 .ins-meta { display: flex; gap: 18px; margin-top: 6px; }
 .ins-meta .pill { font-size: 22px; background: #fff; box-shadow: var(--shadow-soft); color: var(--orange-deep); font-weight: 800; letter-spacing: .02em; }
 .ins-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; margin-top: 46px; }
@@ -627,7 +627,7 @@ body.show-ui .hint { opacity: 1; }
 
 /* 21 Refined problem */
 .s-refined { background: linear-gradient(180deg, #fff, var(--cream)); }
-.s-refined .bottle { position: absolute; right: -30px; top: -40px; width: 300px; transform: rotate(-14deg); filter: drop-shadow(0 30px 40px rgba(110,60,10,.25)); opacity: .95; }
+.s-refined .bottle { position: absolute; z-index: 0; right: -10px; top: -20px; width: 240px; transform: rotate(-14deg); filter: drop-shadow(0 30px 40px rgba(110,60,10,.25)); opacity: .95; }
 .refined { position: relative; margin-top: 20px; padding: 64px 90px 60px; border-radius: 44px; background: #fff; box-shadow: var(--shadow); text-align: center; }
 .refined .qm { position: absolute; font-family: Georgia, serif; font-size: 220px; line-height: 1; color: var(--orange); font-weight: 700; }
 .refined .qm.o { left: 40px; top: -60px; }
@@ -701,3 +701,5 @@ html.print .jmap.focusing [data-c], html.print .jmap.focusing .jstage { opacity:
   .bar-val, .pop { opacity: 1 !important; transform: none !important; }
   .donut .val, .draw, .swoosh path { stroke-dashoffset: 0 !important; }
 }
+
+.s-ins > *:not(.bottle):not(.folio), .s-refined > *:not(.bottle):not(.folio) { position: relative; z-index: 1; }
