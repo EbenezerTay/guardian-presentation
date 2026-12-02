@@ -73,7 +73,15 @@
 
   /* ---------- Responsive 16:9 scaling ---------- */
   function fit() {
-    var s = Math.min(window.innerWidth / 1920, window.innerHeight / 1080);
+    var w = window.innerWidth, h = window.innerHeight;
+    var s = Math.min(w / 1920, h / 1080);
+    // fill the whole screen: stretch the stage to the screen's shape,
+    // and pad the 1920x1080 content area to stay centred inside it
+    var W = Math.max(1920, w / s), H = Math.max(1080, h / s);
+    stage.style.width = W + 'px';
+    stage.style.height = H + 'px';
+    stage.style.setProperty('--ex', ((W - 1920) / 2) + 'px');
+    stage.style.setProperty('--ey', ((H - 1080) / 2) + 'px');
     stage.style.transform = 'translate(-50%, -50%) scale(' + s + ')';
     stage.style.transformOrigin = '50% 50%';
   }

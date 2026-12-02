@@ -42,9 +42,9 @@
   --fs-eyebrow: 17px;
 
   /* Layout */
-  --mx: 112px;
-  --mt: 92px;
-  --mb: 84px;
+  --mx: calc(112px + var(--ex, 0px));
+  --mt: calc(92px + var(--ey, 0px));
+  --mb: calc(84px + var(--ey, 0px));
   --r-lg: 36px;
   --r-md: 26px;
   --r-sm: 16px;
@@ -108,6 +108,7 @@ svg { display: block; }
 
 /* ---------- Slides ---------- */
 .slide {
+  --mx: calc(112px + var(--ex, 0px)); --mt: calc(92px + var(--ey, 0px)); --mb: calc(84px + var(--ey, 0px));
   position: absolute; inset: 0;
   z-index: 1;
   visibility: hidden;
@@ -230,11 +231,11 @@ sup { font-size: .6em; line-height: 0; vertical-align: super; font-weight: 700; 
 }
 
 /* Footnote / sources */
-.source { position: absolute; right: var(--mx); bottom: 34px; font-size: 15px; color: var(--muted); text-align: right; line-height: 1.45; max-width: 1200px; }
+.source { position: absolute; right: var(--mx); bottom: calc(34px + var(--ey, 0px)); font-size: 15px; color: var(--muted); text-align: right; line-height: 1.45; max-width: 1200px; }
 
 /* Slide counter mark on every slide (static, also printed) */
 .folio {
-  position: absolute; left: var(--mx); bottom: 34px;
+  position: absolute; left: var(--mx); bottom: calc(34px + var(--ey, 0px));
   display: flex; align-items: center; gap: 14px;
   font-size: 14px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: rgba(27,19,14,.38);
 }
@@ -541,7 +542,7 @@ body.show-ui .hint { opacity: 1; }
 
 /* 12–16 Stage slides */
 .s-stage { background: linear-gradient(180deg, #FFFFFF 0%, var(--cream) 100%); }
-.rail { position: absolute; top: 56px; right: var(--mx); display: flex; gap: 4px; padding: 6px; border-radius: 999px; background: #fff; box-shadow: var(--shadow-soft); }
+.rail { position: absolute; top: calc(56px + var(--ey, 0px)); right: var(--mx); display: flex; gap: 4px; padding: 6px; border-radius: 999px; background: #fff; box-shadow: var(--shadow-soft); }
 .rail span { position: relative; z-index: 1; width: 156px; text-align: center; padding: 10px 0; font-size: 16px; font-weight: 800; letter-spacing: .04em; color: var(--muted); border-radius: 999px; transition: color 500ms var(--ease); }
 .rail span.on { color: #fff; }
 .rail .ind { position: absolute; z-index: 0; top: 6px; bottom: 6px; width: 156px; border-radius: 999px; background: var(--orange); left: calc(6px + var(--k) * 160px); transform: translateX(var(--from, 0px)); }
