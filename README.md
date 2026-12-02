@@ -22,7 +22,9 @@ js/deck.js            navigation, scaling, counters, transitions, journey intera
 assets/fonts/         Manrope (variable, OFL)
 assets/img/           product photography taken from the original deck
 presentation.pdf      static 16:9 version, one slide per page, final animation states
+presentation.pptx     PowerPoint version of the PDF (one full-slide image per slide, slide text in speaker notes)
 tools/export_pdf.py   regenerates presentation.pdf with Playwright
+tools/export_pptx.py  regenerates presentation.pptx from the slide PNGs
 ```
 
 ## Rebuild the PDF
@@ -30,5 +32,10 @@ tools/export_pdf.py   regenerates presentation.pdf with Playwright
 pip install playwright
 python -m playwright install chromium
 python tools/export_pdf.py
+```
+To rebuild the PowerPoint (needs `pip install python-pptx`):
+```
+python tools/export_pdf.py --png build/png
+python tools/export_pptx.py build/png
 ```
 To get a static version of every slide in the browser, open `index.html?print` (you can also print that page to PDF).

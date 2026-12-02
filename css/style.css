@@ -397,17 +397,26 @@ body.show-ui .hint { opacity: 1; }
 .panel-s { font-size: 16px; color: var(--muted); font-weight: 600; margin-bottom: 14px; padding-left: 22px; }
 .line-chart text { font-family: "Manrope", sans-serif; }
 .ind-left { display: grid; gap: 24px; }
-.ind-mini { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.ind-mini { display: grid; grid-template-columns: .8fr 1.2fr; gap: 24px; }
 .msize { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 18px; }
 .msize .m { padding: 12px 0 0; border-top: 2px solid var(--line); }
 .msize .m .v { font-size: 26px; font-weight: 800; letter-spacing: -.02em; line-height: 1.1; }
 .msize .m .y { font-size: 15px; font-weight: 700; color: var(--muted); letter-spacing: .1em; margin-top: 4px; }
 .msize .m.big { grid-column: 1 / -1; }
 .msize .m.big .v { color: var(--orange); font-size: 34px; }
-.region { display: grid; grid-template-columns: 1fr 190px; gap: 12px; align-items: center; }
+.region { display: grid; grid-template-columns: 1fr 156px; gap: 14px; align-items: center; }
+.wmap { position: relative; aspect-ratio: 766 / 394; }
+.wmap img { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.wmap .wm-base { opacity: 0; transform: scale(.97); transition: opacity 900ms var(--ease) 700ms, transform 1200ms var(--ease) 700ms; }
+.wmap .wm-apac { opacity: 0; clip-path: circle(0% at 74% 52%); filter: drop-shadow(0 6px 14px rgba(242,106,31,.35)); transition: clip-path 1300ms cubic-bezier(.65,0,.35,1) 1300ms, opacity 300ms linear 1300ms; }
+.wmap .wm-ping { position: absolute; left: 74%; top: 46%; width: 14px; height: 14px; margin: -7px; border-radius: 50%; background: var(--orange); opacity: 0; }
+.slide.is-active .wmap .wm-base { opacity: 1; transform: none; }
+.slide.is-active .wmap .wm-apac { opacity: 1; clip-path: circle(75% at 74% 52%); }
+.slide.is-active .wmap .wm-ping { animation: wmPing 2.4s var(--ease) 2.4s infinite; }
+@keyframes wmPing { 0% { opacity: .7; transform: scale(1); } 80%, 100% { opacity: 0; transform: scale(9); } }
 .region .rv-badge { padding: 18px 16px; border-radius: 20px; background: linear-gradient(160deg, #FFF1E6, #FFE0C8); text-align: center; }
 .region .rv-badge .t { font-size: 17px; font-weight: 700; color: var(--ink-2); }
-.region .rv-badge .v { font-size: 28px; font-weight: 800; line-height: 1.1; letter-spacing: -.02em; color: var(--orange-deep); margin-top: 4px; }
+.region .rv-badge .v { font-size: 25px; font-weight: 800; line-height: 1.1; letter-spacing: -.02em; color: var(--orange-deep); margin-top: 4px; }
 .ind-notes { margin-top: 26px; font-size: 23px; gap: 8px; color: var(--ink-2); font-weight: 500; }
 
 /* 06 Where Guardian Sits */
@@ -659,6 +668,8 @@ body.show-ui .hint { opacity: 1; }
   .rv, .rv-l, .rv-r, .rv-s, .rv-img { transform: none !important; clip-path: none !important; }
   .split .w > span { transform: none !important; }
   .ambient i, .s-cover .art img, .s-close .art img, .s-brand .visual .bottle, .s-problem .glow { animation: none !important; }
+  .wmap img { transition-duration: 1ms !important; transition-delay: 0ms !important; }
+  .wmap .wm-ping { display: none; }
   .bar-fill, .slide .donut .val, .draw, .swoosh path, .kw::before, .pop, .rail .ind { transition-duration: 1ms !important; transition-delay: 0ms !important; }
 }
 
@@ -680,6 +691,8 @@ html.print .slide::before { content: ""; position: absolute; inset: 0; z-index: 
 html.print .s-problem::before, html.print .s-cover::before, html.print .s-close::before { display: none; }
 html.print *, html.print *::before, html.print *::after { animation: none !important; transition: none !important; }
 html.print :is(.rv, .rv-l, .rv-r, .rv-s, .rv-img, .rv-fade) { opacity: 1 !important; transform: none !important; clip-path: none !important; }
+html.print .wmap img { opacity: 1 !important; transform: none !important; clip-path: none !important; }
+html.print .wmap .wm-ping { display: none; }
 html.print .node.rv-s { transform: translate(-50%, -50%) !important; }
 html.print .split .w > span { transform: none !important; }
 html.print .bar-fill { transform: none !important; }
